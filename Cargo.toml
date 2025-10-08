@@ -1,0 +1,22 @@
+[package]
+name = "renewabl"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = { version = "1.0" }
+axum = { version = "0.8", features = ["tokio", "json"] }
+chrono = { version = "0.4.41", default-features = false, features = ["serde"] }
+diesel = { version = "2.2", features = ["chrono", "postgres", "serde_json"] }
+diesel_migrations = { version = "2" }
+deadpool-diesel = { version = "0.6", features = ["postgres"] }
+figment = { version = "0.10", features = ["env", "toml"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = { version = "1.0" }
+thiserror = { version = "2.0" }
+tokio = { version = "1.45", features = ["sync", "macros", "rt-multi-thread"] }
+tracing = { version = "0.1" }
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+utoipa = { version = "5.4", default-features = false, features = ["axum_extras", "chrono", "macros"]  }
+utoipa-axum = { version = "0.2", default-features = false }
+utoipa-swagger-ui = { version = "9.0", default-features = false, features = ["axum", "vendored"] }

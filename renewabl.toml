@@ -1,0 +1,2 @@
+database_url = "postgres://postgres:example@localhost/renewabl"
+bind_addr = "0.0.0.0:8080"

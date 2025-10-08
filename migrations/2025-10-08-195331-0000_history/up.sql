@@ -1,0 +1,6 @@
+CREATE TABLE history
+(
+    id BIGSERIAL PRIMARY KEY,
+    datetime TIMESTAMP NOT NULL,
+    filters JSONB NOT NULL
+)
